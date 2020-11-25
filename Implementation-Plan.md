@@ -16,8 +16,23 @@
 ## Step 4. Setup Dev Environment
 
 * Setup Virtual Machine (Ubuntu Server 20.04 LTS, at least 50 GB of storage)
-* Install [IOTA Hornet](https://github.com/nuriel77/hornet-playbook)
+* Install [IOTA Hornet](https://github.com/nuriel77/hornet-playbook#installation)
 * Install [Streams-HTTP-Gateway](https://github.com/iot2tangle/Streams-http-gateway)
 * Install [Keepy](https://github.com/iot2tangle/Keepy)
-* Install [ESP32 Repositories](https://github.com/Agro-iot/iot2tangle.lima/tree/main/esp32-http-sender) and **run the code**!
+* Install [ESP32 Repositories](https://github.com/Agro-iot/iot2tangle.lima/tree/main/esp32-http-sender)
+
+## Step 5. Run the code
+
+* Start [IOTA Hornet](https://github.com/nuriel77/hornet-playbook#hornet-controller-app)
+* Start **Streams-HTTP-Gateway**  
+Go to the directory and run the command `cargo run --release`  
+The output will be something like this:  
+`>> Starting....`  
+`>> Listening on http://0.0.0.0:8080`
+* Start **Keepy**  
+Go to the directory and run the command `node keepy.js`  
+The output will be something like this:  
+`>> Server listening on port 3002`
+* Run the **ESP32 code** 
+
 
