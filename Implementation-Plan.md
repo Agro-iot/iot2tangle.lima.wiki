@@ -33,6 +33,6 @@ The output will be something like this:
 Go to the directory and run the command `node keepy.js`  
 The output will be something like this:  
 `>> Server listening on port 3002`
-* Run the **ESP32 code** 
+* Run **ESP32 code** 
 
 
