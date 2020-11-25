@@ -1,1 +1,1 @@
-a
+![lima_architecture](https://user-images.githubusercontent.com/42292104/100216278-16806f80-2ee0-11eb-9c5a-e5eca94e7099.png)
