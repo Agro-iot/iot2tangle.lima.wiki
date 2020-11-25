@@ -37,3 +37,7 @@ Go to the directory and run the command `node keepy.js`
 The output will be something like this:  
 `>> Server listening on port 3002`
 * Run [ESP32 code and debug](https://github.com/Agro-iot/iot2tangle.lima/tree/main/esp32-http-sender#4-compile-and-download-the-firmware)
+
+**DEMO**
+
+![running_debugging_esp32_animation](https://user-images.githubusercontent.com/42292104/100288480-c38cd380-2f44-11eb-9e04-360201bb182b.gif)
