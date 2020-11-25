@@ -13,4 +13,4 @@ This project is based on [I2T Standard](https://github.com/Agro-iot/iot2tangle.o
 The same principle applies to wearable technologies (i.e. smartwatches or wristbands) adding other sensors such as GPS or oximeters to have the full picture of the end user's physical activity. Thanks to IOTA Streams Framework, the user is always in control of its own data and decides who and when can access it.
 
 ### Future Steps
-Make a PCB board and a 3D-printed enclosure prototype for portable funcionality. Also integrate other types of connectivity like LPWAN to expand the use case scenarios.
+Make a PCB board using a medical grade sensor (MLX90614DCI) and a 3D-printed enclosure prototype for portable funcionality. Also integrate other types of connectivity like LPWAN to expand the use case scenarios.
