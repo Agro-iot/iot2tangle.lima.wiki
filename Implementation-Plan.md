@@ -11,7 +11,10 @@
 
 ## Step 3. Circuit Connection
 
-* Please refer to [Hardware Components](https://github.com/Agro-iot/iot2tangle.lima/wiki/Hardware-Components) and [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.lima/wiki/Circuit-Diagram) 
+* Please refer to [Hardware Components](https://github.com/Agro-iot/iot2tangle.lima/wiki/Hardware-Components) and [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.lima/wiki/Circuit-Diagram)
+* After circuit connection, you should have something similar to:  
+
+![mlx_esp32_small](https://user-images.githubusercontent.com/42292104/100285481-f764fa80-2f3e-11eb-8d67-2d4a408aae92.jpg)
 
 ## Step 4. Setup Dev Environment
 
