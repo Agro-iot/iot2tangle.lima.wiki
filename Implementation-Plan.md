@@ -11,7 +11,7 @@
 
 ## Step 3. Circuit Connection
 
-* Please refer to [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.lima/wiki/Circuit-Diagram)
+* Please refer to [Hardware Components](https://github.com/Agro-iot/iot2tangle.lima/wiki/Hardware-Components) and [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.lima/wiki/Circuit-Diagram) 
 
 ## Step 4. Setup Dev Environment
 
