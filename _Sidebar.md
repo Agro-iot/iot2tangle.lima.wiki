@@ -3,3 +3,4 @@
 * [Circuit Diagram](https://github.com/Agro-iot/iot2tangle.lima/wiki/Circuit-Diagram)
 * [Hardware Components](https://github.com/Agro-iot/iot2tangle.lima/wiki/Hardware-Components)
 * [Implementation Plan](https://github.com/Agro-iot/iot2tangle.lima/wiki/Implementation-Plan)
+* [References](https://github.com/Agro-iot/iot2tangle.lima/wiki/References)
